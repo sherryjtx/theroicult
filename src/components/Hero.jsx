@@ -25,7 +25,7 @@ export default function Hero() {
   return (
     <section 
       ref={container}
-      className="relative flex h-[100dvh] w-full items-end pb-24 px-8 md:px-24 overflow-hidden bg-background"
+      className="relative flex min-h-[100dvh] w-full items-end pb-24 px-8 md:px-24 overflow-hidden bg-background"
     >
       {/* Background with Dark Red Theme */}
       <div className="absolute inset-0 z-0 select-none">
